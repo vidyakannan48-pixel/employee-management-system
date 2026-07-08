@@ -1,0 +1,3 @@
+1002,meena,designer,Design,50000.0
+1003,vidya,ui,IT,45000.0
+1004,saranya,ui & ux,Design,80000.0
